@@ -46,7 +46,7 @@ footer a{color:var(--mint);text-decoration:none;margin:0 12px}
 
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: July 5, 2026 &nbsp;·&nbsp; Last updated: November 12, 2026</p>
+  <p class="meta">Effective date: July 5, 2026 &nbsp;·&nbsp; Last updated: December 12, 2026</p>
 
   <div class="summary-box">
     <strong>Plain-English summary:</strong> Contacts Cleaners processes your contacts entirely on your device. We have no servers, no accounts, and no way to see your data. Nothing leaves your iPhone through our app — ever.
@@ -67,13 +67,15 @@ footer a{color:var(--mint);text-decoration:none;margin:0 12px}
     <li>Create local backups before any modification</li>
   </ul>
   <p><strong>Contact notes.</strong> This includes the Notes field of your contacts. Apple requires a special entitlement for apps to read contact notes, and Contacts Cleaners uses it only to carry notes through the actions you choose: when you merge contacts, their notes are combined into the contact you keep; notes are included in the backups the app creates; and they are restored if you roll a change back. Notes are handled on your device like all other contact data and are never transmitted.</p>
-  <p>We access only what is necessary to perform these functions. We do not access your camera, microphone, location, photos, or any other device data.</p>
+  <p>We access only what is necessary to perform these functions. We do not access your camera, microphone, location, or any other device data.</p>
+  <p><strong>Contact photos.</strong> The app does not have access to your photo library. If you choose to add a photo to a contact, you pick it with Apple's photo picker, and the app receives only the one photo you picked. It is resized on your device and saved to that contact only after a backup, like every other change, and it can be undone from History. You can also use a photo from another copy of the same contact, or plain initials drawn on your device.</p>
 
   <h2>4. How we process your data</h2>
   <p><strong>All processing is on-device and local only.</strong> Contacts Cleaners operates without a backend server. Your contact data is processed in memory on your iPhone and is never transmitted over a network by our app. We have no infrastructure capable of receiving your data, because none exists.</p>
   <p>Backups created by the app before merge, delete or Auto-Clean operations are stored on your device, in a folder named ContactBackups in the app's Documents folder; archives you create (contacts saved to a file and then removed from your iPhone) are stored in a folder named Archives in the same place, and the optional Auto-Clean setup saves a full backup of all your contacts (a vCard plus a full snapshot) in ContactBackups. You can see them in the Files app under On My iPhone → Contacts Cleaners, and you can share or delete them yourself; if you choose to share one, it goes where you send it. Like other files on your iPhone, these backups may be included in your iCloud or computer device backup if you have those turned on — that is controlled by your iOS settings, not by us. Backups are deleted when you uninstall the app.</p>
   <p><strong>Change History.</strong> Before every change the app makes to your contacts (a merge, a delete, an archive or restore, an edit made through the app, an Auto-Clean run, or a roll-back), it saves a copy of each affected contact — every field, including notes and the full-size photo, plus which account it was in — together with a plain-language description of the change. This History is stored in the app's private storage on your device (not in the Files app) and is never transmitted. It lets you roll a change back and restore contacts to their original accounts. By default it is kept for 90 days; in Settings you can choose 30 days, 90 days, 1 year or forever, and a "Clear History" button deletes all of it.</p>
   <p>The Swipe to Clean feature remembers which contacts you chose to keep so they don't come up again. It stores each kept contact's internal identifier and a one-way hash (a scrambled fingerprint, not readable as a name, number or address) of its name, phone numbers and email addresses, along with your review progress, in the app's private storage on your device. "Reset Reviewed Contacts" in the app's Settings erases it.</p>
+  <p><strong>Your own notes about people.</strong> If you answer "How do you know them?" for a contact, put contacts in Circles (inner 5, close 15, wider 50), or pin Smart Groups, the app saves those choices in its private storage on your device, linked to the contact's internal identifier. To notice newly added contacts, it also remembers which contacts it has already seen, using their internal identifiers and the same one-way hash described above. None of this is transmitted, and none of it changes your contacts. Your answer is written into a contact's Notes field only if you turn on "Also add to note"; that write is backed up first, recorded in History, and can be undone.</p>
 
   <h2>5. Information we do not collect</h2>
   <p>We do not collect, store, transmit, or share:</p>
